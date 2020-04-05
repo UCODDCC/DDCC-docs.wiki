@@ -1,4 +1,4 @@
-### Introduction
+# Index
 * [Home](Home)
 * [System overview](System-overview)
 #### [User's guide](User's-guide)
