@@ -15,10 +15,10 @@ The client library is fully sequential, so the end user will need to implement t
 The system is composed of multiples subsystems, the following documents explains the task and interfaces of each subsystem.
 
 * [DDCC-libraries](Libraries)
-* [DDCC-regional-master](regional-master)
-* [DDCC-regional-balancer](regional-balancer)
-* [DDCC-container-orchestrator](container-orchestrator)
-* [DDCC-containers-code](containers-code)
-* [DDCC-dockers](dockers)
+* [DDCC-regional-master](Regional-master)
+* [DDCC-regional-balancer](Regional-balancer)
+* [DDCC-container-orchestrator](Container-orchestrator)
+* [DDCC-containers-code](Containers-code)
+* [DDCC-dockers](Dockers)
 
 please, refer to [System overview](System-overview) for a less in depth explanation.
