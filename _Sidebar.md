@@ -2,6 +2,7 @@
 #### [Home](Home)
 #### [User's guide](User's-guide)
 #### [Developer's guide](Developer's-guide)
+* [Network protocol](Network-protocol)
 * [Introduction to the system](Developer's-introduction-to-the-system)
 * [Libraries](Libraries)
 * [Regional master](Regional-master)
