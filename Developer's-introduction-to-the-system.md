@@ -67,17 +67,5 @@ The most complex node, it handles the resources (containers) witch contains the 
 
 The containers are started, stopped and removed by the _Container orchestrator_, this containers can be _Docker_ containers, _Podman_ containers or any other container technology implemented.
 
-
-
-
-# The Subsystems
-The system is composed of multiples subsystems as shown in the diagram, the following documents explains the task and interfaces of each subsystem.
-
-* [Libraries](Libraries)
-* [Regional master](Regional-master)
-* [Regional balancer](Regional-balancer)
-* [Container orchestrator](Container-orchestrator)
-* [Containers code](Containers-code)
-* [Dockers](Dockers)
-
-please, refer to [System overview](System-overview) for a less in depth explanation.
+***
+[Previous: .]     -------------------------     [Next: Libraries](Libraries)
