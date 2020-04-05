@@ -36,7 +36,7 @@ Let's start by exposing the system architecture and interaction
 (   container   )/    (   container   )/
  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾       ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
 ```
-This diagram shows an example of fully working DDCC system where a client request an operation handled by the resource _A_, The request it shown in the steps 1-10, and additionally it is shown how the system adapts to the specific load at the moment, removing the container _C.1_ and creating a new instance of the resource _D_ in _D.1_
+This diagram shows an example of simplified DDCC system where a client request an operation handled by the resource _A_, The request it shown in the steps 1-10, and additionally it is shown how the system adapts to the specific load at the moment, removing the container _C.1_ and creating a new instance of the resource _D_ in _D.1_
 
 
 The system is composed of four main responsibility subsystems:
