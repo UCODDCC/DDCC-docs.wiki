@@ -49,5 +49,5 @@ All connections must be encrypted by the receiving side public key, so the commu
 
 The key should be generated at the application or call at the client if none is specified.
 
-***m
+***
 [[Next: Developer's introduction to the system](Developer's-introduction-to-the-syste)] -#------ [[Next: Libraries](Libraries)]
