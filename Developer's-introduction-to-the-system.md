@@ -3,7 +3,7 @@ Let's start by exposing the system architecture and interaction
 
 ```
                                      2.resource? ___                   /‾‾‾‾‾‾‾‾‾/|
- _________               /‾‾‾‾‾‾‾‾‾‾/|---------►|  B|3:frwd: request? /         / |
+ _________               /‾‾‾‾‾‾‾‾‾‾/|---------►|  B|3:frwd: resource?/         / |
 |        X|  1.request  /es.xxx.yyy/ |          |  A|---------------►|‾‾‾‾‾‾‾‾‾|  |
 |‾‾‾‾‾‾‾‾‾|-----------►|‾‾‾‾‾‾‾‾‾‾|  |7:resource|L L|   6:resource   |container|  |
 |>$ user  |            |regional  |  |  ip:port |O A|       ip:port  |orches-  |  /
