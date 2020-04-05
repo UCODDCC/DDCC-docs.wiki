@@ -68,4 +68,4 @@ The most complex node, it handles the resources (containers) witch contains the 
 The containers are started, stopped and removed by the _Container orchestrator_, this containers can be _Docker_ containers, _Podman_ containers or any other container technology implemented.
 
 ***
-[Previous: .]     ---------------------------------------------------     [[Next: Libraries](Libraries)]
+[Previous: .] ------------------------------------------------------------------------------------------------------------------------------------------ [[Next: Libraries](Libraries)]
