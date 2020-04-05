@@ -2,8 +2,6 @@ Welcome to the _UDOCCDD_ project!
 
 Here you will find all the necessary information regarding the use and develop of the _UDODDCC_ system.
 
-A great place to start for both users and developers is the [System overview](System-overview), where a basic concept of the system workings is explained.
-
 # User's guide
 This system is focused on security and ease of use for the Programmer implementing the _UDODDCC_ system, so ease of use is a must, and we offer the facility and flexibility of multiples platforms for developing your application.
 
