@@ -27,4 +27,4 @@ The most complex node, it handles the resources (containers) witch contains the 
 The containers are started, stopped and removed by the _DDCC-container-orchestrator_, this containers can be _Docker_ containers, _Podman_ containers or any other container technology implemented.
 
 ***
-Please, refer to [Developer](Developer) for an in depth explanation
+Please, refer to [Developer](Developer#subsystems) for an in depth explanation
