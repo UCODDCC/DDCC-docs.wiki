@@ -10,3 +10,5 @@ This was started as a university project, I don't expect this to be big, but her
 The project is focused in providing a transparent yet secure user interface where the user can request some distributed computation with a specified timeout, if the request is accepted, the client will be given a response.
 
 The client library is fully sequential, so the end user will need to implement the parallelization of all the computation needed in the application.
+
+### [see the documentation](Developer's-introduction-to-the-system)
