@@ -1,3 +1,3 @@
 todo
 ***
-[[Previous: Regional balancer](Regional-balancer)] ---#------- [[Next: Container orchestrator](Container-orchestrator)]
+[[Previous: Regional master](Regional-master)] ---#------- [[Next: Container orchestrator](Container-orchestrator)]
