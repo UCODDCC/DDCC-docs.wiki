@@ -9,7 +9,7 @@ This system is focused on security and ease of use for the Programmer implementi
 
 **C**, **C++**, **Python3** or **Go** are some of the available supported languages, so you can choose that it is best for you.
 
-For further reading here is the [full user's guide](https://github.com/UCODDCC/DDCC-docs/wiki/User's-guide)
+For further reading here is the [full user's guide](https://github.com/UCODDCC/DDCC-docs/wiki/User's-guide).
 
 # Developer's guide
 [full developer's guide](https://github.com/UCODDCC/DDCC-docs/wiki/Developer's-introduction-to-the-system).
