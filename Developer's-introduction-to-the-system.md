@@ -3,18 +3,18 @@ Let's start by exposing the system architecture and interaction
 
 ```
                                      2.resource? ___                   /‾‾‾‾‾‾‾‾‾/|
- _________               /‾‾‾‾‾‾‾‾‾‾/|---------►|  B|frwd: request?   /         / |
+ _________               /‾‾‾‾‾‾‾‾‾‾/|---------►|  B|3:frwd: request? /         / |
 |        X|  1.request  /es.xxx.yyy/ |          |  A|---------------►|‾‾‾‾‾‾‾‾‾|  |
-|‾‾‾‾‾‾‾‾‾|-----------►|‾‾‾‾‾‾‾‾‾‾|  | resource |L L|     resource   |container|  |
+|‾‾‾‾‾‾‾‾‾|-----------►|‾‾‾‾‾‾‾‾‾‾|  |7:resource|L L|   6:resource   |container|  |
 |>$ user  |            |regional  |  |  ip:port |O A|       ip:port  |orches-  |  /
-| library |  response  |    master|  /◄---------|L N|◄---------------|   trator| /
+| library | 8:response |    master|  /◄---------|L N|◄---------------|   trator| /
 |_________|◄-----------|          | /           |D C|                |_________|/
                        |__________|/            |  E|                 |   ▲ | | ▲
                                                 |  R|                 |   | | | |
-                                                 ‾‾‾   are you idle?  |   | | | |
+                                                 ‾‾‾ 4:are you idle?  |   | | | |
          /------------------------------------------------------------/   | | | |
          |                                                                | | | |
-         |      I am idle                                                 | | | |
+         |      5:I am idle                                               | | | |
          |   |------------------------------------------------------------/ | | |
          |   |                                                              | | |
          ▼   |                                                              | | |
