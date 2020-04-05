@@ -2,7 +2,7 @@
 Let's start by exposing the system architecture and interaction
 
 ```
-                                     2.resource? ___                   /‾‾‾‾‾‾‾‾‾/|                   
+                                     2.resource? ___                   /‾‾‾‾‾‾‾‾‾/|
  _________               /‾‾‾‾‾‾‾‾‾‾/|---------►|  B|frwd: request?   /         / |
 |        X|  1.request  /es.xxx.yyy/ |          |  A|---------------►|‾‾‾‾‾‾‾‾‾|  |
 |‾‾‾‾‾‾‾‾‾|-----------►|‾‾‾‾‾‾‾‾‾‾|  | resource |L L|     resource   |container|  |
