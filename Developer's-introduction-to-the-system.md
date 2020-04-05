@@ -7,7 +7,7 @@ Let's start by exposing the system architecture and interaction
 |        X|  1.request  /es.xxx.yyy/ |          |  A|---------------►|‾‾‾‾‾‾‾‾‾|  |
 |‾‾‾‾‾‾‾‾‾|-----------►|‾‾‾‾‾‾‾‾‾‾|  |7:resource|L L|   6:resource   |container|  |
 |>$ user  |            |regional  |  |  ip:port |O A|       ip:port  |orches-  |  /
-| library | 10:response|    master|  /◄---------|L N|◄---------------|   trator| /
+| library | 10:response|    master|  /◄---------|A N|◄---------------|   trator| /
 |_________|◄-----------|          | /           |D C|                |_________|/
                        |__________|/            |  E|                  | ▲ | | ▲
            9:response   ▲       |               |  R|                  | | | | |
