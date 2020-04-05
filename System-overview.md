@@ -25,3 +25,6 @@ It is also responsible for accepting and configuring new _DDCC-contaier-orchestr
 The most complex node, it handles the resources (containers) witch contains the code witch handles the client request (_DDCC-containers-code_) in a specific container instantiation.
 
 The containers are started, stopped and removed by the _DDCC-container-orchestrator_, this containers can be _Docker_ containers, _Podman_ containers or any other container technology implemented.
+
+***
+Please, refer to [Developer](Developer) for an in depth explanation
